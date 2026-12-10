@@ -1,0 +1,6 @@
+{
+  "name": "Cultura Quiz",
+  "description": "Jeu de quiz de culture générale hors ligne en français avec 6 catégories, 3 niveaux de difficulté et sauvegarde locale des records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
